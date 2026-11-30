@@ -456,19 +456,6 @@
       "business_name": "한국보건산업진흥원 사업공고"
     },
     {
-      "title": "2026년 중소기업 연구인력지원사업(파견) 11월 공고",
-      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281283&flag=rndList",
-      "ministry": "중소벤처기업부",
-      "agency": "국가과학기술연구회",
-      "form": "통합공고",
-      "type": "본공고",
-      "deadline": "2026-11-30 [D-day]",
-      "deadline_time": "23:59",
-      "contact": "1357",
-      "amount": "0억원",
-      "business_name": "공공연연구인력파견지원(참여기업접수용)"
-    },
-    {
       "title": "2026년도 스페이스파이오니어사업 신규과제 재공모",
       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1253341&flag=rndList",
       "ministry": "과학기술정보통신부",
@@ -495,5 +482,5 @@
       "business_name": "한국연구재단연구운영비지원(R&D)"
     }
   ],
-  "last_checked": "2026-11-30 13:57"
+  "last_checked": "2026-11-30 18:38"
 }
