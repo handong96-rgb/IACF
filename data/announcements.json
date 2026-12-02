@@ -14,6 +14,19 @@
       "business_name": "지역거점AX혁신기술개발(R&D)"
     },
     {
+      "title": "2027년 한-스페인 에너지국제공동연구사업신규지원대상 연구개발과제 공고_(2027)한-스페인 공동펀딩 RD",
+      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284079&flag=rndList",
+      "ministry": "기후에너지환경부",
+      "agency": "한국에너지기술평가원",
+      "form": "개별공고",
+      "type": "본공고",
+      "deadline": "2027-02-02 [D-62]",
+      "deadline_time": "18:00",
+      "contact": "02-3469-8436",
+      "amount": "15억원",
+      "business_name": "에너지국제공동연구(R&D)"
+    },
+    {
       "title": "인문학 분야별 학문생태계 유지조건 분석을 위한 기초연구",
       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284051&flag=rndList",
       "ministry": "",
@@ -391,5 +404,5 @@
       "business_name": "한국연구재단연구운영비지원(R&D)"
     }
   ],
-  "last_checked": "2026-12-03 04:00"
+  "last_checked": "2026-12-03 07:33"
 }
