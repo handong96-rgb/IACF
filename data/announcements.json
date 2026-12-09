@@ -469,19 +469,6 @@
       "business_name": "지역거점AX혁신기술개발(R&D)"
     },
     {
-      "title": "2026년도 4차 「전력정보화 및 정책지원사업 (재생에너지 분야)」 과제 공고",
-      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284553&flag=rndList",
-      "ministry": "기후에너지환경부",
-      "agency": "한국에너지공단",
-      "form": "개별공고",
-      "type": "본공고",
-      "deadline": "2026-12-09 [D-day]",
-      "deadline_time": "16:00",
-      "contact": "052-920-0684",
-      "amount": "0.28억원",
-      "business_name": "전력정보화및정책지원(전력기금)(R&D)"
-    },
-    {
       "title": "2027년 한-스페인 에너지국제공동연구사업신규지원대상 연구개발과제 공고_(2027)한-스페인 공동펀딩 RD",
       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284079&flag=rndList",
       "ministry": "기후에너지환경부",
@@ -573,19 +560,6 @@
       "business_name": "개인기초연구(과기정통부)(R&D)"
     },
     {
-      "title": "2027년도 1차 개인기초연구(핵심연구(도약형)) 신규과제 공모_(2027)핵심연구(도약형)",
-      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284029&flag=rndList",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "form": "개별공고",
-      "type": "본공고",
-      "deadline": "2026-12-09 [D-day]",
-      "deadline_time": "18:00",
-      "contact": "0428696802",
-      "amount": "0억원",
-      "business_name": "개인기초연구(과기정통부)(R&D)"
-    },
-    {
       "title": "2027년도 1차 개인기초연구(신진연구(유형B)) 신규과제 공모_(2027)신진연구(유형B)",
       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284028&flag=rndList",
       "ministry": "과학기술정보통신부",
@@ -612,19 +586,6 @@
       "business_name": "개인기초연구(과기정통부)(R&D)"
     },
     {
-      "title": "2027년도 1차 개인기초연구(핵심연구(유형C)) 신규과제 공모_(2027)핵심연구(유형C)",
-      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284026&flag=rndList",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "form": "개별공고",
-      "type": "본공고",
-      "deadline": "2026-12-09 [D-day]",
-      "deadline_time": "18:00",
-      "contact": "0428696114",
-      "amount": "0억원",
-      "business_name": "개인기초연구(과기정통부)(R&D)"
-    },
-    {
       "title": "2027년도 1차 개인기초연구(신진연구(유형A)) 신규과제 공모_(2027)신진연구(유형A)",
       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284025&flag=rndList",
       "ministry": "과학기술정보통신부",
@@ -634,32 +595,6 @@
       "deadline": "2026-12-10 [D-1]",
       "deadline_time": "18:00",
       "contact": "0428696802",
-      "amount": "0억원",
-      "business_name": "개인기초연구(과기정통부)(R&D)"
-    },
-    {
-      "title": "2027년도 1차 개인기초연구(핵심연구(유형B)) 신규과제 공모_(2027)핵심연구(유형B)",
-      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284024&flag=rndList",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "form": "개별공고",
-      "type": "본공고",
-      "deadline": "2026-12-09 [D-day]",
-      "deadline_time": "18:00",
-      "contact": "0428696114",
-      "amount": "0억원",
-      "business_name": "개인기초연구(과기정통부)(R&D)"
-    },
-    {
-      "title": "2027년도 1차 개인기초연구(핵심연구(유형A)) 신규과제 공모_(2027)핵심연구(유형A)",
-      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284023&flag=rndList",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "form": "개별공고",
-      "type": "본공고",
-      "deadline": "2026-12-09 [D-day]",
-      "deadline_time": "18:00",
-      "contact": "0428696805\n0428696814",
       "amount": "0억원",
       "business_name": "개인기초연구(과기정통부)(R&D)"
     },
@@ -846,5 +781,5 @@
       "business_name": "한국연구재단연구운영비지원(R&D)"
     }
   ],
-  "last_checked": "2026-12-09 21:30"
+  "last_checked": "2026-12-10 05:13"
 }
