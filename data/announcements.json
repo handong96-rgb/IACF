@@ -534,19 +534,6 @@
       "business_name": "공공연연구인력파견지원(참여기업접수용)"
     },
     {
-      "title": "2026년도 스페이스파이오니어사업 신규과제 재공모",
-      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1253341&flag=rndList",
-      "ministry": "과학기술정보통신부",
-      "agency": "한국항공우주연구원",
-      "form": "개별공고",
-      "type": "본공고",
-      "deadline": "2026-12-23 [D-day]",
-      "deadline_time": "18:00",
-      "contact": "042-862-1500",
-      "amount": "220.2억원",
-      "business_name": "스페이스파이오니어"
-    },
-    {
       "title": "2026년도 양자연구교류지원사업(대만, 베트남, 벨기에, 이태리, 체코, 튀르키예, 프랑스) 신규과제 공모",
       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1205127&flag=rndList",
       "ministry": "과학기술정보통신부",
@@ -560,5 +547,5 @@
       "business_name": "한국연구재단연구운영비지원(R&D)"
     }
   ],
-  "last_checked": "2026-12-24 03:21"
+  "last_checked": "2026-12-24 05:20"
 }
