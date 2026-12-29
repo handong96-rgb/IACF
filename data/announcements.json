@@ -8,9 +8,9 @@
       "form": "통합공고",
       "type": "본공고",
       "deadline": "2026-12-29 [D-day]",
-      "deadline_time": "16:00",
-      "contact": "061-338-9755",
-      "amount": "3.8억원",
+      "deadline_time": "18:00",
+      "contact": "0613389755",
+      "amount": "0억원",
       "business_name": "반려동물난치성질환극복기술개발(R&D)"
     },
     {
@@ -1106,5 +1106,5 @@
       "business_name": "한국연구재단연구운영비지원(R&D)"
     }
   ],
-  "last_checked": "2026-12-29 14:13"
+  "last_checked": "2026-12-29 17:00"
 }
