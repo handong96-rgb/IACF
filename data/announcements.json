@@ -573,6 +573,45 @@
       "business_name": "스케일업기술사업화프로그램(R&D)"
     },
     {
+      "title": "[2027년 제1차] 국가신약개발사업 신규지원 대상과제 통합공고_(2027)신약 임상개발",
+      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1285237&flag=rndList",
+      "ministry": "과학기술정보통신부",
+      "agency": "재단법인 국가신약개발재단",
+      "form": "통합공고",
+      "type": "본공고",
+      "deadline": "2027-01-14 [D-13]",
+      "deadline_time": "14:00",
+      "contact": "02-6379-3083 , 02-6379-3068 , 02-6379-3077 , 02-6379-3062 , 02-6379-3208 , 02-6379-3081",
+      "amount": "180억원",
+      "business_name": "국가신약개발사업(R&D)(과학기술정보통신부)"
+    },
+    {
+      "title": "[2027년 제1차] 국가신약개발사업 신규지원 대상과제 통합공고_(2027)신약 RD 생태계 구축 연구",
+      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1285236&flag=rndList",
+      "ministry": "과학기술정보통신부",
+      "agency": "재단법인 국가신약개발재단",
+      "form": "통합공고",
+      "type": "본공고",
+      "deadline": "2027-01-14 [D-13]",
+      "deadline_time": "14:00",
+      "contact": "02-6379-3083 , 02-6379-3068 , 02-6379-3077 , 02-6379-3062 , 02-6379-3208 , 02-6379-3081",
+      "amount": "38억원",
+      "business_name": "국가신약개발사업(R&D)(과학기술정보통신부)"
+    },
+    {
+      "title": "[2027년 제1차] 국가신약개발사업 신규지원 대상과제 통합공고_(2027)신약 기반 확충 연구",
+      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1285235&flag=rndList",
+      "ministry": "과학기술정보통신부",
+      "agency": "재단법인 국가신약개발재단",
+      "form": "통합공고",
+      "type": "본공고",
+      "deadline": "2027-01-14 [D-13]",
+      "deadline_time": "14:00",
+      "contact": "02-6379-3083 , 02-6379-3068 , 02-6379-3062 , 02-6379-3208 , 02-6379-3081",
+      "amount": "20억원",
+      "business_name": "국가신약개발사업(R&D)(과학기술정보통신부)"
+    },
+    {
       "title": "2027년 「AX실증밸리조성(RD) 」사업 신규지원대상 과제 통합 공고(지정공모)",
       "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1285745&flag=rndList",
       "ministry": "과학기술정보통신부",
@@ -1028,5 +1067,5 @@
       "business_name": "에너지국제공동연구(R&D)"
     }
   ],
-  "last_checked": "2027-01-02 04:12"
+  "last_checked": "2027-01-02 06:32"
 }
